@@ -3,9 +3,7 @@
 
 using namespace std;
 
-//test
-//comment 2
-//comment 3
+//this is a test
 
 int main () {
   cout << "Hello World" << endl;
